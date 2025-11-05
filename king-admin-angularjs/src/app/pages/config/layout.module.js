@@ -8,6 +8,7 @@
     function routeConfig($httpProvider) {
 
         $httpProvider.interceptors.push('authExpiredInterceptor');
+        $httpProvider.defaults.withCredentials = true;
     }
 
 })();
